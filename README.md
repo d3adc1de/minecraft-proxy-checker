@@ -1,7 +1,14 @@
-# Tauri + React + Typescript
+Minecraft Proxy Checker
+SOCKS5 aggregation & validation tool for Minecraft.
 
-This template should help get you started developing with Tauri, React and Typescript in Vite.
+Features
+FAST / STRICT scan modes
+Realtime proxy validation
+TXT export
+SOCKS5 filtering
+Cache system
+Download
+Go to the Releases section.
 
-## Recommended IDE Setup
-
-- [VS Code](https://code.visualstudio.com/) + [Tauri](https://marketplace.visualstudio.com/items?itemName=tauri-apps.tauri-vscode) + [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer)
+Author
+Made by D3adCode
